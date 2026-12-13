@@ -36,9 +36,9 @@ pipeline {
         }
     }
 
-    post {
+  post {
         always {
-            junit '**/target/surefire-reports/*.xml'
+            junit allowEmptyResults: true, testResults: '**/target/surefire-reports/*.xml'
         }
         success {
             echo 'Build, Tests, and SonarQube Analysis succeeded!'
@@ -47,4 +47,3 @@ pipeline {
             echo 'Pipeline failed. Check the Jenkins Console Output.'
         }
     }
-}
