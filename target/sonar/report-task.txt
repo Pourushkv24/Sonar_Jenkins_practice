@@ -1,6 +1,0 @@
-projectKey=jenkins-sonar
-serverUrl=http://localhost:9000
-serverVersion=26.12.0.136340
-dashboardUrl=http://localhost:9000/dashboard?id=jenkins-sonar
-ceTaskId=d35f64a2-0f56-4f84-9ab7-a7ecb355b50b
-ceTaskUrl=http://localhost:9000/api/ce/task?id=d35f64a2-0f56-4f84-9ab7-a7ecb355b50b
